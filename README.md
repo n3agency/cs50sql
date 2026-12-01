@@ -1,6 +1,6 @@
 # CS50 Intro to Database with SQL Solutions
 <p align="center">
-  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" />
+  <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
 </p>
 
 This repository contains solutions for the CS50 Intro to Database with SQL
