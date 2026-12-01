@@ -1,4 +1,5 @@
 # CS50 Intro to Database with SQL Solutions
+<img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" height="150px" />
 
 This repository contains solutions for the CS50 Intro to Database with SQL
 course, a part of Harvard University's renowned CS50 curriculum.
